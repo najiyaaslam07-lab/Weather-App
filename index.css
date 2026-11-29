@@ -1,11 +1,10 @@
-/* Universal Selector */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Body */
 body {
     font-family: Arial, sans-serif;
     background: #f0f2f5;
@@ -13,20 +12,17 @@ body {
     transition: 0.3s;
 }
 
-/* Main Container */
 .container {
     max-width: 900px;
     margin: 0 auto;
     padding: 30px 20px;
 }
 
-/* Heading */
 h1 {
     text-align: center;
     margin: 30px 0;
 }
 
-/* Theme Toggle */
 .theme-toggle {
     display: flex;
     justify-content: flex-end;
@@ -45,7 +41,6 @@ button:hover {
     opacity: 0.85;
 }
 
-/* Search Section */
 .search-section {
     display: flex;
     gap: 10px;
@@ -60,7 +55,6 @@ input {
     font-size: 16px;
 }
 
-/* Weather Card */
 .weather-card {
     background: white;
     padding: 25px;
@@ -81,13 +75,11 @@ input {
     margin-top: 15px;
 }
 
-/* Loading */
 .loading {
     text-align: center;
     margin: 20px;
 }
 
-/* Error */
 .error {
     background: #fee2e2;
     color: #b91c1c;
@@ -96,7 +88,6 @@ input {
     margin-bottom: 20px;
 }
 
-/* Favorites */
 .favorites-section {
     margin-top: 30px;
 }
@@ -120,7 +111,6 @@ input {
    
 }
 
-/* Dark Mode */
 body.dark {
     background: #181818;
     color: white;

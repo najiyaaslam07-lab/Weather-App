@@ -1,3 +1,4 @@
+
 let city_input = document.getElementById("cityInput");
 let search_button = document.getElementById("searchBtn");
 
@@ -7,9 +8,9 @@ let error_msg = document.getElementById("errorMsg");
 let favorites_list = document.getElementById("favoritesList");
 let theme_button = document.getElementById("themeBtn");
 
-const API_KEY = "0021e69bd0aa10c7fa127a909e16eace";
+const API_KEY = "1";
 
-// SEARCH WEATHER
+// weather searching:
 search_button.addEventListener("click", async function () {
 
     let city = city_input.value;
@@ -26,7 +27,7 @@ search_button.addEventListener("click", async function () {
 
 });
 
-// GET WEATHER INFO
+// weather info:
 async function getweather(city) {
 
     try {
@@ -57,7 +58,7 @@ async function getweather(city) {
 
 }
 
-// SHOW WEATHER
+// show the weather:
 function setweather(data) {
 
     weather_card.innerHTML = "";
@@ -83,7 +84,7 @@ function setweather(data) {
 
 }
 
-// FAVOURITE ADDING
+// adding favorites:
 function addFavorite(city) {
 
     let stored = JSON.parse(localStorage.getItem("favorites")) || [];
@@ -101,7 +102,7 @@ function addFavorite(city) {
 
 }
 
-// LOAD FAVORITES
+// load favorites:
 function loadFavorites() {
 
     let stored = JSON.parse(localStorage.getItem("favorites")) || [];
@@ -141,7 +142,7 @@ function loadFavorites() {
 
 }
 
-// SEARCH FAVORITE CITY
+// search favorites city:
 async function searchWeather(city) {
 
     let data = await getweather(city);
@@ -152,7 +153,7 @@ async function searchWeather(city) {
 
 }
 
-// THEME CHANGE
+// darck and light:
 theme_button.addEventListener("click", function () {
 
     document.body.classList.toggle("dark");
@@ -164,6 +165,4 @@ theme_button.addEventListener("click", function () {
     }
 
 });
-
-// LOAD SAVED FAVORITES
 loadFavorites();
